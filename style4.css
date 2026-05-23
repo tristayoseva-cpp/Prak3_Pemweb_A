@@ -1,0 +1,13 @@
+/* tristayoseva_202432036 */
+
+body {
+    background: linear-gradient(135deg, #1a1a2e 0%, #2c3e50 100%);
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.nav-link:hover {
+    color: #f1c40f !important;
+}
